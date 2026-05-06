@@ -1,0 +1,42 @@
+class OverloadDemo
+{
+    // Power method for int
+    void power(int a)
+    {
+        System.out.println("Square = " + (a * a));
+    }
+
+    // Power method for double
+    void power(double a)
+    {
+        System.out.println("Square = " + (a * a));
+    }
+
+    // Absolute method for int
+    void absolute(int a)
+    {
+        System.out.println("Absolute = " + Math.abs(a));
+    }
+
+    // Absolute method for double
+    void absolute(double a)
+    {
+        System.out.println("Absolute = " + Math.abs(a));
+    }
+
+    public static void main(String args[])
+    {
+        OverloadDemo obj = new OverloadDemo();
+
+        obj.power(5);
+
+        obj.power(4.5);
+
+        obj.absolute(-10);
+
+        obj.absolute(-7.8);
+
+        // Using Math class static method
+        System.out.println("Math Power = " + Math.pow(2,3));
+    }
+}
